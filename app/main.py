@@ -10,7 +10,7 @@ app = FastAPI()
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000", "https://labelshot.io"],
+    allow_origins=["http://localhost:3000", "https://maquete.ai"],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
